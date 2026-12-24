@@ -9,13 +9,13 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/__l5e/assets-v1/34edf246-4eef-4427-8afc-46ba48eb82d6/icon-192-v5.png",
+      "src": "/icon-192-v5.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/__l5e/assets-v1/67c207b6-7b3d-420a-9ee8-ee9ebc940826/icon-512-v5.png",
+      "src": "/icon-512-v5.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
